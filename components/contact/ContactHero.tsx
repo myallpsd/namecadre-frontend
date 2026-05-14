@@ -54,7 +54,7 @@ export default function ContactHero() {
           </motion.div>
         </motion.div>
 
-        <motion.div ref={ref} variants={fadeRight} style={{ y }} className="lg:col-span-5">
+        <motion.div ref={ref} variants={fadeRight} style={{ y }} className="relative lg:col-span-5">
           <div className="overflow-hidden rounded-3xl border border-border bg-card p-3 shadow-sm dark:border-border dark:bg-card">
             <AIImage
               aspect="horizontal"

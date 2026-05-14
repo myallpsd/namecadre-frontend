@@ -22,7 +22,7 @@ export default function AboutCulture() {
     <SectionWrapper className="bg-background py-20 md:py-28" variants={staggerContainer}>
       <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
         <motion.div variants={flipLeft}>
-          <div ref={ref} className="overflow-hidden rounded-2xl">
+          <div ref={ref} className="relative overflow-hidden rounded-2xl">
             <motion.div style={{ y }}>
               <AIImage src="/images/about/about-culture.png" aspect="horizontal" prompt="diverse tech company team having a casual standup meeting in a bright modern office with plants and whiteboards, collaborative atmosphere, photorealistic, editorial style, 8K" />
             </motion.div>

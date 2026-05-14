@@ -2,12 +2,13 @@
 
 import { Star } from "lucide-react";
 import { Reveal } from "@/components/email/Reveal";
+import { designContract } from "@/lib/design-contract";
 
 export function EmailTrustBar() {
   return (
     <Reveal>
-      <section className="border-y border-[var(--hv-landing-border)] bg-[var(--hv-landing-surface)] px-4 py-8">
-        <div className="mx-auto flex max-w-7xl flex-col items-center gap-6 lg:flex-row lg:justify-between">
+      <section className="border-y border-[var(--hv-landing-border)] bg-[var(--hv-landing-surface)] py-8">
+        <div className={`${designContract.container} flex flex-col items-center gap-6 lg:flex-row lg:justify-between`}>
           <p className="font-heading text-xl font-bold text-[var(--hv-landing-heading)]">Trusted by 12,000+ businesses</p>
           <div className="grid grid-cols-5 gap-3 opacity-70">
             {Array.from({ length: 5 }).map((_, i) => (

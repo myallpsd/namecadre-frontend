@@ -18,7 +18,7 @@ export default function EmailPage() {
   return (
     <>
       <Header />
-      <main className="hvx-email overflow-x-hidden bg-[var(--hv-landing-bg)] font-body text-[var(--hv-landing-text)]">
+      <main className="hvx-email overflow-x-hidden bg-background bg-[var(--hv-landing-bg)] font-body text-foreground text-[var(--hv-landing-text)]">
         <EmailHero />
         <EmailTrustBar />
         <EmailFeatures />

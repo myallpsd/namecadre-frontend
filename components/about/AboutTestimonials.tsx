@@ -21,7 +21,7 @@ export default function AboutTestimonials() {
     <SectionWrapper className="bg-background py-20 md:py-28" variants={staggerContainer}>
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <AnimatedHeadline text="What Our Customers Say About Us" className="text-center font-heading text-3xl font-bold text-foreground dark:text-foreground md:text-4xl" />
-        <motion.div ref={ref} variants={flipUp} className="mx-auto mt-10 max-w-4xl overflow-hidden rounded-2xl">
+        <motion.div ref={ref} variants={flipUp} className="relative mx-auto mt-10 max-w-4xl overflow-hidden rounded-2xl">
           <motion.div style={{ y }}>
             <AIImage src="/images/about/about-testimonials.png" aspect="horizontal" prompt="happy business owner at laptop in a bright café, reviewing a dashboard with uptime graphs, satisfied expression, warm natural light, photorealistic, 8K, editorial" />
           </motion.div>

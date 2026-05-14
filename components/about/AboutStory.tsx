@@ -23,7 +23,7 @@ export default function AboutStory() {
           <Link href="#about-press" className="mt-6 inline-flex font-semibold text-primary focus-visible:ring-2 focus-visible:ring-primary">Read the full founder&apos;s story →</Link>
         </motion.div>
         <motion.div variants={flipRight} className="order-1 lg:order-2">
-          <div ref={ref} className="overflow-hidden rounded-2xl">
+          <div ref={ref} className="relative overflow-hidden rounded-2xl">
             <motion.div style={{ y }}>
               <AIImage src="/images/about/about-story.png" aspect="vertical" prompt="solo developer working late at night at a desk with multiple monitors showing server dashboards and code, cinematic blue and amber light, focused and determined, photorealistic, 8K" />
             </motion.div>

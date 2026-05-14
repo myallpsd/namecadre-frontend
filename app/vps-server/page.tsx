@@ -26,7 +26,7 @@ export default function VpsServerPage() {
   return (
     <>
       <Header />
-      <main className="hvx-vps-server overflow-x-hidden bg-[var(--vps-page-bg)] font-body text-[var(--vps-text)]">
+      <main className="hvx-vps-server overflow-x-hidden bg-background bg-[var(--vps-page-bg)] font-body text-foreground text-[var(--vps-text)]">
         <VpsHero />
         <VpsStatsBar />
         <VpsPlanTypes />

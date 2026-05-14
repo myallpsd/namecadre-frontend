@@ -30,7 +30,7 @@ export default function AboutSustainability() {
           </div>
         </motion.div>
         <motion.div variants={flipRight}>
-          <div ref={ref} className="overflow-hidden rounded-2xl">
+          <div ref={ref} className="relative overflow-hidden rounded-2xl">
             <motion.div style={{ y }}>
               <AIImage src="/images/about/about-sustainability.png" aspect="vertical" prompt="solar panels on top of a modern white data center building surrounded by green trees, bright blue sky, clean energy, aerial wide shot, photorealistic, 8K" />
             </motion.div>

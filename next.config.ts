@@ -5,8 +5,6 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: process.cwd(),
   },
-  // Keep Next output local to this repo to avoid cross-workspace cache/path issues.
-  distDir: ".next-local",
 };
 
 export default nextConfig;

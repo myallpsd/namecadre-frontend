@@ -20,7 +20,7 @@ export default function ContactTestimonials() {
     <SectionWrapper className="bg-background py-20 md:py-28" variants={staggerContainer}>
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <AnimatedHeadline text="Don't Take Our Word for It" className="text-center font-heading text-3xl font-bold text-foreground dark:text-foreground md:text-4xl" />
-        <motion.div ref={ref} style={{ y }} variants={zoomDepth} className="mx-auto mt-10 max-w-4xl overflow-hidden rounded-2xl">
+        <motion.div ref={ref} style={{ y }} variants={zoomDepth} className="relative mx-auto mt-10 max-w-4xl overflow-hidden rounded-2xl">
           <AIImage src="/images/contact/contact-testimonials.png" prompt="split screen showing a happy customer on one side and a friendly support agent on the other side on video call, warm tones, professional, photorealistic, 8K" />
         </motion.div>
         <motion.div variants={staggerContainer} className="mt-10 grid gap-6 lg:grid-cols-3">

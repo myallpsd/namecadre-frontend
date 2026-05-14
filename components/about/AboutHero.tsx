@@ -40,7 +40,7 @@ export default function AboutHero() {
         </motion.div>
 
         <motion.div variants={flipRight}>
-          <div ref={ref} className="overflow-hidden rounded-2xl">
+          <div ref={ref} className="relative overflow-hidden rounded-2xl">
             <motion.div style={{ y }} variants={zoomDepth}>
               <AIImage
                 aspect="horizontal"

@@ -4,8 +4,9 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { motion, useInView, type Variants } from "motion/react";
 import { AIImage } from "@/lib/ai-image";
 import { fadeUp } from "@/lib/motion-variants";
+import { designContract } from "@/lib/design-contract";
 
-export const shell = "mx-auto max-w-7xl px-4 sm:px-6 lg:px-8";
+export const shell = designContract.container;
 export const sectionSoft = "bg-[var(--vps-section-soft)]";
 export const card =
   "rounded-3xl border border-[var(--vps-card-border)] bg-[var(--vps-card-bg)] p-6 shadow-[0_18px_48px_rgba(2,6,23,0.10)] transition";

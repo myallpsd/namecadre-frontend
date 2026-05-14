@@ -20,7 +20,7 @@ export default function ContactOffices() {
     <SectionWrapper className="bg-muted/40 py-20 dark:bg-muted/20 md:py-28" variants={staggerContainer}>
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <AnimatedHeadline text="Find Us Around the World" className="text-center font-heading text-3xl font-bold text-foreground dark:text-foreground md:text-4xl" />
-        <motion.div ref={ref} style={{ y }} variants={zoomDepth} className="mx-auto mt-10 max-w-4xl overflow-hidden rounded-2xl">
+        <motion.div ref={ref} style={{ y }} variants={zoomDepth} className="relative mx-auto mt-10 max-w-4xl overflow-hidden rounded-2xl">
           <AIImage src="/images/contact/contact-offices.png" prompt="modern corporate headquarters building exterior at dusk with glass walls reflecting city lights, professional architecture, wide angle, photorealistic, 8K" />
         </motion.div>
         <motion.div variants={staggerContainer} className="mt-10 grid gap-6 md:grid-cols-3">
