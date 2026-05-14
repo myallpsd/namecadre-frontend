@@ -20,7 +20,7 @@ import {
   VpsStatsBar,
   VpsTestimonials,
   VpsUseCases,
-} from "@/components/vps-server/sections";
+} from "@/components/vps-server";
 
 export default function VpsServerPage() {
   return (

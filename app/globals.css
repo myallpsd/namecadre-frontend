@@ -76,6 +76,16 @@
   --hv-footer-panel-bg: #f8fbff;
   --hv-footer-icon-bg: #f1f5ff;
   --hv-footer-icon-border: rgba(148, 163, 184, 0.4);
+  /* Semantic token bridge (CSS-var-first strategy) */
+  --background: var(--hv-landing-bg);
+  --foreground: var(--hv-landing-text);
+  --muted: var(--hv-brand-soft);
+  --muted-foreground: var(--hv-landing-muted);
+  --card: var(--hv-landing-surface-strong);
+  --card-foreground: var(--hv-landing-text);
+  --border: var(--hv-landing-border);
+  --primary: var(--hv-brand);
+  --primary-foreground: var(--hv-brand-on);
 }
 
 body.hvx-theme-dark {
@@ -144,6 +154,16 @@ body.hvx-theme-dark {
   --hv-footer-panel-bg: rgba(255, 255, 255, 0.04);
   --hv-footer-icon-bg: rgba(255, 255, 255, 0.06);
   --hv-footer-icon-border: rgba(148, 163, 184, 0.32);
+  /* Semantic token bridge (dark mode) */
+  --background: var(--hv-landing-bg);
+  --foreground: var(--hv-landing-text);
+  --muted: var(--hv-brand-soft);
+  --muted-foreground: var(--hv-landing-muted);
+  --card: var(--hv-landing-surface-strong);
+  --card-foreground: var(--hv-landing-text);
+  --border: var(--hv-landing-border);
+  --primary: var(--hv-brand);
+  --primary-foreground: var(--hv-brand-on);
 }
 
 html,
